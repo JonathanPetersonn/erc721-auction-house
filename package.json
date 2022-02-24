@@ -1,0 +1,32 @@
+{
+  "name": "erc721-auction-house",
+  "version": "1.0.0",
+  "description": "Sealed-bid auction house for ERC721 NFTs",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:rinkeby": "hardhat run scripts/deploy.js --network rinkeby",
+    "coverage": "hardhat coverage"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "nft",
+    "auction",
+    "erc721"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.0.4",
+    "@nomiclabs/hardhat-waffle": "^2.0.2",
+    "@openzeppelin/contracts": "^4.5.0",
+    "chai": "^4.3.4",
+    "ethereum-waffle": "^3.4.0",
+    "ethers": "^5.5.3",
+    "hardhat": "^2.8.3",
+    "hardhat-gas-reporter": "^1.0.7",
+    "solidity-coverage": "^0.7.18",
+    "dotenv": "^14.2.0"
+  }
+}

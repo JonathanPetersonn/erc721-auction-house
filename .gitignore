@@ -1,0 +1,15 @@
+node_modules
+.env
+
+# Hardhat files
+cache
+artifacts
+
+# Coverage
+coverage
+coverage.json
+
+# TypeChain
+typechain
+.DS_Store
+.claude/
